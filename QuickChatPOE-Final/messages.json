@@ -1,0 +1,14 @@
+[
+  {
+    "recipient": "+27123456789",
+    "message": "Hello there"
+  },
+  {
+    "recipient": "+27876543210",
+    "message": "Good morning"
+  },
+  {
+    "recipient": "+27111111111",
+    "message": "QuickChat test message"
+  }
+]
